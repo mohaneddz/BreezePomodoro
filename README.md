@@ -1,3 +1,5 @@
+![BreezePomodoro cover](screenshots/cover.avif)
+
 # Welcome to BreezePomodoro ⏲️
 
 ## Introdcution
