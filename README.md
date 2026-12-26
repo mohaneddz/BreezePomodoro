@@ -99,4 +99,4 @@ If you'd like to contribute to this project, feel free to fork the repository an
 
 ## License ⚖️
 
-This project is open-source and available under the [MIT License](LICENSE).
+This project is source-available under the [MITNC-1.0](LICENSE) (MIT + NO CLAUDE). It is not an OSI open source license.

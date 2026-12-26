@@ -23,7 +23,7 @@
         "cssnano": "^5.0.0"
     },
     "author": "",
-    "license": "ISC",
+    "license": "SEE LICENSE IN LICENSE",
     "description": "",
     "dependencies": {
         "sass": "^1.77.8"
